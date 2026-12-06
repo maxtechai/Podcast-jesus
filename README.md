@@ -8,7 +8,6 @@ Vídeos no formato "podcast" entre Jesus e o Diabo, em estilo **3D de longa-metr
 | [`PERSONAGENS.md`](PERSONAGENS.md) | Ficha visual fixa + prompts de imagem de Jesus, do Diabo e do plano duplo |
 | [`CENAS.md`](CENAS.md) | 13 planos de câmera com prompts de movimento (imagem → vídeo), dicas de som |
 | [`ROTEIRO-EP01.md`](ROTEIRO-EP01.md) | Roteiro completo do episódio 1, marcado com os planos |
-| [`APRENDIZADOS-VIDEO.md`](APRENDIZADOS-VIDEO.md) | Método do vídeo "canal dark viral no Claude" e como aplicar no podcast |
 
 ## Fluxo de produção
 1. **Personagens:** gerar os retratos (Prompt 1) de cada personagem → escolher o melhor → usar como referência fixa.
